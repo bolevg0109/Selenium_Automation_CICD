@@ -1,0 +1,15 @@
+[
+  {
+    "email":"VaishPractice@gmail.com",
+    "pass":"Google@456",
+    "Product":"ZARA COAT 3"},
+  {"email":"TestSelenium123@gmail.com",
+    "pass":"TestSelenium123",
+    "Product":"ZARA COAT 3"},
+  {"email":"TestSelenium123@gmail.com",
+    "pass":"TestSelenium123",
+    "Product":"ADIDAS ORIGINAL"},
+  {"email":"TestSelenium123@gmail.com",
+    "pass":"TestSelenium123",
+    "Product":"ADIDAS ORIGINAL 6"}
+]

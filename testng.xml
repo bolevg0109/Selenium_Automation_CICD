@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite" parallel="methods">
+    <listeners>
+       <listener class-name="TestPresteps.TESTNGListener"></listener>
+    </listeners>
+
+    <test verbose="2" preserve-order="true"
+          name="TestPractice" >
+
+        <classes>
+            <class name="TestCAse.E2E_Journey">
+
+<!--                <methods>-->
+<!--                    <include name="orderPageValidation"/>-->
+<!--                    <include name="SUBMITORDER"/>-->
+
+<!--                </methods>-->
+            </class>
+            <class name="TestCAse.ERROR_VALIDATIONS">
+<!--                <methods>-->
+<!--                    <include name="CartPageError"/>-->
+<!--                    <include name="LoginPageError"/>-->
+<!--                </methods>-->
+            </class>
+        </classes>
+    </test>
+</suite>
