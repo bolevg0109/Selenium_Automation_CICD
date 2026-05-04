@@ -11,6 +11,7 @@ import java.io.IOException;
 
 public class ERROR_VALIDATIONS extends BASE_TC {
     @Test
+	///made changes
     public void CartPageError() throws InterruptedException, IOException {
 
         ProductCateloguePage PG= getLandingPage().loginApplication("TestSelenium123@gmail.com","TestSelenium123");
